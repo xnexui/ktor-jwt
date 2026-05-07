@@ -1,0 +1,11 @@
+.idea/
+.gradle/
+.gradle-user-home/
+build/
+out/
+local.properties
+server.out.log
+server.err.log
+.tools/
+.env
+data/
